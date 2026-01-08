@@ -1,0 +1,1801 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Inter Tight", sans-serif;
+}
+
+:root{
+    --black: black;
+    --white: white;
+    --grey: #737373;
+    --purple: #8B5CF6;
+}
+
+
+.container {
+    max-width: 1521px;
+    margin: 0 auto;
+
+}
+
+/* header */
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+header nav ul li a {
+    color: var(--black);
+}
+
+header nav ul li a:hover {
+    border-bottom: 3px solid var(--purple);
+}
+
+header nav ul button {
+    color: var(--white);
+    border: none;
+    background-color: var(--purple);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+header .hero {
+    width: 100%;
+    height: 699px;
+}
+
+header .hero .text {
+    width: 787px;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0px;
+    margin: 0 auto;
+}
+
+header .hero .text h1 {
+    font-family: Inter Tight;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 80px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+header .hero .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--grey);
+}
+
+header .hero .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header .hero .buttons .btn {
+    color: var(--white);
+    border: none;
+    background-color: var(--purple);
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+
+header .hero .buttons .button {
+    color: var(--purple);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+
+header .container .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+header .container .cards .card {
+    width: 450px;
+    height: 200px;
+    background-color: var(--black);
+    border-radius: 12px;
+    color: var(--white);
+
+}
+
+header .container .cards .card h1 {
+    padding: 10px 50px;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card p {
+    padding: 0 50px;
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card img {
+    width: 28.000001907348633;
+    height: 28.000001907348633;
+    opacity: 1;
+    position: relative;
+    top: 43px;
+    left: 17px;
+
+}
+
+
+
+/* main */
+
+
+main {
+    width: 100%;
+    background-color: #F5F5F5;
+}
+
+main .sec-one h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+
+main .sec-one .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+main .sec-one .cards .card {
+    width: 350px;
+    height: 470px;
+    border: 1px solid #E5E5E5;
+    padding: 14px 14px;
+    border-radius: 9px;
+}
+
+main .sec-one .cards .card h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    padding: 10px 0;
+
+}
+
+main .sec-one .cards .card p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: var(--grey);
+    padding: 10px 0;
+}
+
+main .sec-one .cards .card h6 {
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+
+}
+
+main .sec-one .cards .card button {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--purple);
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    cursor: pointer;
+}
+
+
+main .sec-two {
+    background-image: url(./images/back.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+}
+
+main .sec-two h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--white);
+    padding: 80px 0px;
+
+}
+
+main .sec-two p {
+    padding: 30px 0;
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+
+main .sec-three .boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    padding: 0px 120px;
+}
+
+main .sec-three .boxes .box {
+    display: flex;
+    align-items: center;
+}
+
+
+main .sec-three .boxes .box .text {
+    width: 671px;
+    height: 263px;
+    gap: 20px;
+    opacity: 1;
+}
+
+main .sec-three .boxes .box .text h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 30px 0px;
+}
+
+main .sec-three .boxes .box .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--grey);
+}
+
+
+
+/* footer */
+
+footer .container {
+    display: flex;
+}
+
+
+footer .logo {
+    padding: 50px 80px;
+    flex-direction: column;
+}
+
+
+footer .logo .icons {
+    padding: 50px 0px;
+    display: flex;
+    gap: 20px;
+}
+
+footer .pages {
+    display: flex;
+    padding: 50px 150px;
+    gap: 100px;
+}
+
+footer .pages .product{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .product h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .res{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .res h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .com{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .com h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+
+
+
+@media screen and (max-width: 447px) {
+    
+/* header */
+
+header nav ul {
+    gap: 20px;
+}
+
+header nav ul img{
+    display: none;
+}
+
+header nav ul li a {
+    display: none;
+}
+header nav ul button {
+
+    display: none;}
+
+header .hero {
+    height: auto;
+}
+
+header .hero .text {
+    width: auto;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0px;
+    margin: 0 auto;
+}
+
+header .hero .text h1 {
+    font-family: Inter Tight;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+header .hero .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--grey);
+}
+
+header .hero .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header .hero .buttons .btn {
+    color: var(--white);
+    border: none;
+    background-color: var(--purple);
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+
+header .hero .buttons .button {
+    color: var(--purple);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+
+header .container .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+header .container .cards .card {
+    width: 450px;
+    height: 200px;
+    background-color: var(--black);
+    border-radius: 12px;
+    color: var(--white);
+
+}
+
+header .container .cards .card h1 {
+    padding: 10px 50px;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card p {
+    padding: 0 50px;
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card img {
+    width: 28.000001907348633;
+    height: 28.000001907348633;
+    opacity: 1;
+    position: relative;
+    top: 43px;
+    left: 17px;
+
+}
+
+
+
+/* main */
+
+
+main {
+    width: 100%;
+    background-color: #F5F5F5;
+}
+
+main .sec-one h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+main .sec-one .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+main .sec-one .cards .card {
+    width: 350px;
+    height: 470px;
+    border: 1px solid #E5E5E5;
+    padding: 14px 14px;
+    border-radius: 9px;
+}
+
+main .sec-one .cards .card h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    padding: 10px 0;
+
+}
+
+main .sec-one .cards .card p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: var(--grey);
+    padding: 10px 0;
+}
+
+main .sec-one .cards .card h6 {
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+
+}
+
+main .sec-one .cards .card button {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--purple);
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    cursor: pointer;
+}
+
+
+main .sec-two {
+    background-image: url(./images/back.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+}
+
+main .sec-two h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--white);
+    padding: 50px 0px;
+
+}
+
+main .sec-two p {
+    padding: 30px 0;
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+
+main .sec-three .boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    padding: 0px 20px;
+}
+
+main .sec-three .boxes .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .sec-three .boxes .box img{
+    width: 100%;
+}
+
+
+main .sec-three .boxes .box .text {
+    width: auto;
+    height: auto;
+}
+
+main .sec-three .boxes .box .text h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 30px 0px;
+}
+
+main .sec-three .boxes .box .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--grey);
+}
+
+
+
+/* footer */
+
+footer .container {
+    display: none;
+}
+
+
+footer .logo {
+    padding: 50px 20px;
+    flex-direction: column;
+}
+
+
+footer .logo .icons {
+    padding: 50px 0px;
+    display: flex;
+    gap: 20px;
+}
+
+footer .pages {
+    display: none;
+    padding: 50px 150px;
+    gap: 100px;
+}
+
+footer .pages .product{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .product h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .res{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .res h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .com{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .com h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+}
+
+
+@media screen and (min-width: 447px) and (max-width: 767px) {
+    
+/* header */
+
+header nav ul {
+    gap: 20px;
+}
+
+header nav ul img{
+    display: none;
+}
+
+header nav ul li a {
+    display: none;
+}
+header nav ul button {
+
+    display: none;}
+
+header .hero {
+    height: auto;
+}
+
+header .hero .text {
+    width: auto;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0px;
+    margin: 0 auto;
+}
+
+header .hero .text h1 {
+    font-family: Inter Tight;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+header .hero .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--grey);
+}
+
+header .hero .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header .hero .buttons .btn {
+    color: var(--white);
+    border: none;
+    background-color: var(--purple);
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+
+header .hero .buttons .button {
+    color: var(--purple);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+
+header .container .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+header .container .cards .card {
+    width: 90%;
+    height: 200px;
+    background-color: var(--black);
+    border-radius: 12px;
+    color: var(--white);
+
+}
+
+header .container .cards .card h1 {
+    padding: 10px 50px;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card p {
+    padding: 0 50px;
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card img {
+    width: 28.000001907348633;
+    height: 28.000001907348633;
+    opacity: 1;
+    position: relative;
+    top: 43px;
+    left: 17px;
+
+}
+
+
+
+/* main */
+
+
+main {
+    width: 100%;
+    background-color: #F5F5F5;
+}
+
+main .sec-one h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+main .sec-one .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+main .sec-one .cards .card {
+    width: 350px;
+    height: 470px;
+    border: 1px solid #E5E5E5;
+    padding: 14px 14px;
+    border-radius: 9px;
+}
+
+main .sec-one .cards .card h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    padding: 10px 0;
+
+}
+
+main .sec-one .cards .card p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: var(--grey);
+    padding: 10px 0;
+}
+
+main .sec-one .cards .card h6 {
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+
+}
+
+main .sec-one .cards .card button {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--purple);
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    cursor: pointer;
+}
+
+
+main .sec-two {
+    background-image: url(./images/back.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+}
+
+main .sec-two h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--white);
+    padding: 50px 0px;
+
+}
+
+main .sec-two p {
+    padding: 30px 0;
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+
+main .sec-three .boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    padding: 0px 20px;
+}
+
+main .sec-three .boxes .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .sec-three .boxes .box img{
+    width: 100%;
+}
+
+
+main .sec-three .boxes .box .text {
+    width: auto;
+    height: auto;
+}
+
+main .sec-three .boxes .box .text h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 30px 0px;
+}
+
+main .sec-three .boxes .box .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--grey);
+}
+
+
+
+/* footer */
+
+footer .container {
+    display: flex;
+}
+
+
+footer .logo {
+    padding: 50px 20px;
+    flex-direction: column;
+}
+
+
+footer .logo .icons {
+    padding: 50px 0px;
+    display: flex;
+    gap: 20px;
+}
+
+footer .pages {
+    display: none;
+    padding: 50px 150px;
+    gap: 100px;
+}
+
+footer .pages .product{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .product h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .res{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .res h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .com{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .com h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    
+/* header */
+
+header nav ul {
+    gap: 20px;
+}
+
+header nav ul img{
+    display: flex;
+}
+
+header nav ul li a {
+    display: flex;
+}
+header nav ul button {
+
+    display: flex;}
+
+header .hero {
+    height: auto;
+}
+
+header .hero .text {
+    width: auto;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0px;
+    margin: 0 auto;
+}
+
+header .hero .text h1 {
+    font-family: Inter Tight;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+header .hero .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--grey);
+}
+
+header .hero .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header .hero .buttons .btn {
+    color: var(--white);
+    border: none;
+    background-color: var(--purple);
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+
+header .hero .buttons .button {
+    color: var(--purple);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+
+header .container .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+header .container .cards .card {
+    width: 450px;
+    height: 200px;
+    background-color: var(--black);
+    border-radius: 12px;
+    color: var(--white);
+
+}
+
+header .container .cards .card h1 {
+    padding: 10px 50px;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card p {
+    padding: 0 50px;
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card img {
+    width: 28.000001907348633;
+    height: 28.000001907348633;
+    opacity: 1;
+    position: relative;
+    top: 43px;
+    left: 17px;
+
+}
+
+
+
+/* main */
+
+
+main {
+    width: 100%;
+    background-color: #F5F5F5;
+}
+
+main .sec-one h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+main .sec-one .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+main .sec-one .cards .card {
+    width: 350px;
+    height: 470px;
+    border: 1px solid #E5E5E5;
+    padding: 14px 14px;
+    border-radius: 9px;
+}
+
+main .sec-one .cards .card h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    padding: 10px 0;
+
+}
+
+main .sec-one .cards .card p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: var(--grey);
+    padding: 10px 0;
+}
+
+main .sec-one .cards .card h6 {
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+
+}
+
+main .sec-one .cards .card button {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--purple);
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    cursor: pointer;
+}
+
+
+main .sec-two {
+    background-image: url(./images/back.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+}
+
+main .sec-two h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--white);
+    padding: 50px 0px;
+
+}
+
+main .sec-two p {
+    padding: 30px 0;
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+
+main .sec-three .boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    padding: 0px 20px;
+}
+
+main .sec-three .boxes .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .sec-three .boxes .box img{
+    width: 100%;
+}
+
+
+main .sec-three .boxes .box .text {
+    width: auto;
+    height: auto;
+}
+
+main .sec-three .boxes .box .text h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 30px 0px;
+}
+
+main .sec-three .boxes .box .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--grey);
+}
+
+
+
+/* footer */
+
+footer .container {
+    display: flex;
+}
+
+
+footer .logo {
+    padding: 50px 20px;
+    flex-direction: column;
+}
+
+
+footer .logo .icons {
+    padding: 50px 0px;
+    display: flex;
+    gap: 20px;
+}
+
+footer .pages {
+    width: 400px;
+    display: flex;
+    padding: 50px 150px;
+    gap: 100px;
+}
+
+footer .pages .product{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .product h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .res{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .res h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+footer .pages .com{
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .pages .com h1 {
+    color: #171717;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+}
+
+
+@media screen and (min-width: 1025px) and (max-width: 1500px) {
+    
+/* header */
+
+header nav ul {
+    gap: 20px;
+}
+
+header nav ul img{
+    display: flex;
+}
+
+header nav ul li a {
+    display: flex;
+}
+header nav ul button {
+
+    display: flex;}
+
+header .hero {
+    height: auto;
+}
+
+header .hero .text {
+    width: auto;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0px;
+    margin: 0 auto;
+}
+
+header .hero .text h1 {
+    font-family: Inter Tight;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+header .hero .text p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--grey);
+}
+
+header .hero .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header .hero .buttons .btn {
+    color: var(--white);
+    border: none;
+    background-color: var(--purple);
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+
+header .hero .buttons .button {
+    color: var(--purple);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+
+header .container .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+header .container .cards .card {
+    width: 450px;
+    height: 200px;
+    background-color: var(--black);
+    border-radius: 12px;
+    color: var(--white);
+
+}
+
+header .container .cards .card h1 {
+    padding: 10px 50px;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card p {
+    padding: 0 50px;
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+header .container .cards .card img {
+    width: 28.000001907348633;
+    height: 28.000001907348633;
+    opacity: 1;
+    position: relative;
+    top: 43px;
+    left: 17px;
+
+}
+
+
+
+/* main */
+
+
+main {
+    width: 100%;
+    background-color: #F5F5F5;
+}
+
+main .sec-one h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+main .sec-one .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+main .sec-one .cards .card {
+    width: 350px;
+    height: 470px;
+    border: 1px solid #E5E5E5;
+    padding: 14px 14px;
+    border-radius: 9px;
+}
+
+main .sec-one .cards .card h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    padding: 10px 0;
+
+}
+
+main .sec-one .cards .card p {
+    font-family: Inter Tight;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: var(--grey);
+    padding: 10px 0;
+}
+
+main .sec-one .cards .card h6 {
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+
+}
+
+main .sec-one .cards .card button {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--purple);
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    cursor: pointer;
+}
+
+
+main .sec-two {
+    background-image: url(./images/back.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+}
+
+main .sec-two h1 {
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--white);
+    padding: 50px 0px;
+
+}
+
+main .sec-two p {
+    padding: 30px 0;
+    color: var(--white);
+    font-family: Inter Tight;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+}
